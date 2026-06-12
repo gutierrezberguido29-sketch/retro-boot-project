@@ -15,8 +15,8 @@ jobs:
         distribution: 'temurin'
         cache: gradle
 
-    - name: Dar permisos de ejecucion
-      run: chmod +x gradlew || true
+    - name: Forzar permisos de ejecucion
+      run: chmod +x ./gradlew
 
     - name: Compilar la aplicacion con Gradle
       run: ./gradlew assembleDebug
