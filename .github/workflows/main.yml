@@ -13,9 +13,11 @@ jobs:
       with:
         java-version: '17'
         distribution: 'temurin'
-        cache: gradle
 
-    - name: Forzar permisos de ejecucion
+    - name: Crear ejecutable de Gradle limpio
+      run: gradle wrapper
+
+    - name: Dar permisos de ejecucion
       run: chmod +x ./gradlew
 
     - name: Compilar la aplicacion con Gradle
@@ -26,4 +28,5 @@ jobs:
       with:
         name: app-debug-apk
         path: app/build/outputs/apk/debug/
+
         
