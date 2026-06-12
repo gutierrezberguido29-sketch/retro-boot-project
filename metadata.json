@@ -1,0 +1,6 @@
+{
+  "name": "Retro Boot & Profiles",
+  "description": "Aplicación minimalista con inicio BIOS retro emulado, diagnóstico de hardware de permisos y multicuenta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
